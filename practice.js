@@ -1138,3 +1138,156 @@
 
 // console.log(pattern(10));
 
+
+
+
+
+// const numbers = [10, 20, 30, 40, 50];
+
+// const [first, , ...remaining] = numbers;
+
+// const copy = numbers.slice(1, 4);
+
+// const result = [...remaining, ...copy];
+
+// result.splice(1, 2, ...numbers.slice(-2));
+
+// numbers.splice(2, 1, ...result.slice(0, 2));
+
+// const [a, b = 100, ...rest] = result;
+
+// console.log("first:", first);
+// console.log("remaining:", remaining);
+// console.log("copy:", copy);
+// console.log("result:", result);
+// console.log("numbers:", numbers);
+// console.log("a:", a);
+// console.log("b:", b);
+// console.log("rest:", rest);
+
+
+
+
+// const data = {
+//     name: "Divyansh",
+//     scores: [10, 20, 30],
+//     details: {
+//         age: 20,
+//         skills: ["JS", "CSS"]
+//     }
+// };
+
+// const {
+//     name,
+//     scores: [first, ...others],
+//     details: {
+//         age,
+//         skills: [primary, secondary, third = "HTML"]
+//     }
+// } = data;
+
+// others.splice(0, 1, 99);
+// data.scores.push(40);
+
+// const updated = {
+//     ...data,
+//     scores: [...data.scores.slice(1)],
+//     details: {
+//         ...data.details,
+//         skills: [...data.details.skills, primary]
+//     }
+// };
+
+// const [x, ...y] = updated.scores;
+
+// console.log(name);
+// console.log(first);
+// console.log(others);
+// console.log(data.scores);
+// console.log(primary);
+// console.log(secondary);
+// console.log(third);
+// console.log(updated.scores);
+// console.log(updated.details.skills);
+// console.log(x);
+// console.log(y);
+
+
+
+
+// const a = [1, 2, 3, 4, 5];
+
+// const b = a.splice(1, 3, ...a.slice(3));
+
+// const [x, ...y] = b;
+
+// a.push(...y.splice(0, 1));
+
+// console.log(a);
+// console.log(b);
+// console.log(x);
+// console.log(y);
+
+
+
+// const a = [1, 2, 3];
+
+// const [x = a.pop(), ...y] = a;
+
+// a.splice(0, 1, ...y);
+
+// console.log(a);
+// console.log(x);
+// console.log(y);
+
+
+
+// let a = [undefined, null, 0, false, ""];
+
+// const [x = a.pop(), y = a.shift(), ...z] = a;
+
+// console.log(x, y, z, a);
+
+
+
+// let str = "JavaScript";
+
+// const a = str.slice(-6, -1).split("");
+// const b = a.splice(-3, 2, ...a.slice(0, 2));
+
+// const [x, ...y] = a.reverse();
+
+// console.log(a.join(""));
+// console.log(b.join(""));
+// console.log(x, y.join(""));
+// console.log(str);
+
+
+
+// const a = ["abc", "def", "ghi"];
+
+// const [x, ...y] = a;
+
+// const z = [...x.slice(1), ...y[0]];
+
+// y.splice(0, 1, z.join("").slice(-3));
+
+// console.log(x);
+// console.log(y);
+// console.log(z);
+// console.log(a);
+
+
+
+
+// let a = [1, 2, 3, 4, 5];
+
+// const [x, ...y] = a.splice(1, 3);
+
+// a.splice(1, 0, ...y.reverse());
+
+// const b = a.slice(-3).splice(1);
+
+// const [p = a.pop(), ...q] = b;
+
+// console.log(a, b, x, y, p, q);
